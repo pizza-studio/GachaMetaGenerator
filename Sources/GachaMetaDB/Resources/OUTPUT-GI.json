@@ -2683,6 +2683,28 @@
     "nameTextMapHash" : 3992521194,
     "rank" : 5
   },
+  "10000147" : {
+    "id" : 10000147,
+    "l10nMap" : {
+      "de-de" : "Danica",
+      "en-us" : "Danica",
+      "es-es" : "Dánica",
+      "fr-fr" : "Danica",
+      "id-id" : "Danica",
+      "it-it" : "Danica",
+      "ja-jp" : "ダニカ",
+      "ko-kr" : "다니카",
+      "pt-pt" : "Danica",
+      "ru-ru" : "Даника",
+      "th-th" : "Danica",
+      "tr-tr" : "Danica",
+      "vi-vn" : "Danica",
+      "zh-cn" : "达妮卡",
+      "zh-tw" : "達妮卡"
+    },
+    "nameTextMapHash" : 2044438002,
+    "rank" : 5
+  },
   "10000148" : {
     "id" : 10000148,
     "l10nMap" : {
@@ -2704,6 +2726,28 @@
     },
     "nameTextMapHash" : 2727450010,
     "rank" : 4
+  },
+  "10000149" : {
+    "id" : 10000149,
+    "l10nMap" : {
+      "de-de" : "Anastasya",
+      "en-us" : "Anastasya",
+      "es-es" : "Anastasia",
+      "fr-fr" : "Anastasya",
+      "id-id" : "Anastasya",
+      "it-it" : "Anastasya",
+      "ja-jp" : "アナスターシャ",
+      "ko-kr" : "아나스타샤",
+      "pt-pt" : "Anastasya",
+      "ru-ru" : "Анастасия",
+      "th-th" : "Anastasya",
+      "tr-tr" : "Anastasya",
+      "vi-vn" : "Anastasya",
+      "zh-cn" : "安娜丝塔夏",
+      "zh-tw" : "安娜絲塔夏"
+    },
+    "nameTextMapHash" : 618784050,
+    "rank" : 5
   },
   "10000150" : {
     "id" : 10000150,
@@ -4773,6 +4817,28 @@
     "nameTextMapHash" : 3259124203,
     "rank" : 4
   },
+  "12438" : {
+    "id" : 12438,
+    "l10nMap" : {
+      "de-de" : "Flammender Löwenzahn",
+      "en-us" : "Blazing Lionfang",
+      "es-es" : "Colmillo Leoardiente",
+      "fr-fr" : "Croc-de-lion flamboyant",
+      "id-id" : "Blazing Lionfang",
+      "it-it" : "Zanna leonina ardente",
+      "ja-jp" : "炎烈獅牙",
+      "ko-kr" : "라이언의 열정",
+      "pt-pt" : "Presa do Leão Ardente",
+      "ru-ru" : "Пламенный клык льва",
+      "th-th" : "Blazing Lionfang",
+      "tr-tr" : "Alevli Aslandiş",
+      "vi-vn" : "Nanh Sư Tử Rực Lửa",
+      "zh-cn" : "炎烈狮牙",
+      "zh-tw" : "炎烈獅牙"
+    },
+    "nameTextMapHash" : 986027107,
+    "rank" : 4
+  },
   "12501" : {
     "id" : 12501,
     "l10nMap" : {
@@ -5013,6 +5079,28 @@
       "zh-tw" : "超越之匙"
     },
     "nameTextMapHash" : 3034568739,
+    "rank" : 5
+  },
+  "12517" : {
+    "id" : 12517,
+    "l10nMap" : {
+      "de-de" : "Frühlingsflut",
+      "en-us" : "Torrents of Spring",
+      "es-es" : "Marea de la Primavera",
+      "fr-fr" : "Torrents de printemps",
+      "id-id" : "Torrents of Spring",
+      "it-it" : "Torrenti primaverili",
+      "ja-jp" : "春の水",
+      "ko-kr" : "봄의 파도",
+      "pt-pt" : "Maré da Primavera",
+      "ru-ru" : "Вешнее половодье",
+      "th-th" : "Torrents of Spring",
+      "tr-tr" : "İlkbahar Selleri",
+      "vi-vn" : "Thủy Triều Mùa Xuân",
+      "zh-cn" : "春潮",
+      "zh-tw" : "春潮"
+    },
+    "nameTextMapHash" : 86159539,
     "rank" : 5
   },
   "13101" : {
@@ -8291,6 +8379,28 @@
       "zh-tw" : "霜結的誓金枝"
     },
     "nameTextMapHash" : 2250670211,
+    "rank" : 5
+  },
+  "15517" : {
+    "id" : 15517,
+    "l10nMap" : {
+      "de-de" : "Silberlicht",
+      "en-us" : "Silverdawn",
+      "es-es" : "Alba Argéntea",
+      "fr-fr" : "Aube d'argent",
+      "id-id" : "Silverdawn",
+      "it-it" : "Alba argentea",
+      "ja-jp" : "白銀の夜明け",
+      "ko-kr" : "은빛 백야",
+      "pt-pt" : "Aurora Prateada",
+      "ru-ru" : "Серебряный рассвет",
+      "th-th" : "Silverdawn",
+      "tr-tr" : "Gümüş Şafak",
+      "vi-vn" : "Ngày Bạc",
+      "zh-cn" : "银昼",
+      "zh-tw" : "銀晝"
+    },
+    "nameTextMapHash" : 405838867,
     "rank" : 5
   }
 }
