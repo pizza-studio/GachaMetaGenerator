@@ -1779,6 +1779,46 @@
     "nameTextMapHash" : 5591079138023962224,
     "rank" : 5
   },
+  "1514" : {
+    "id" : 1514,
+    "l10nMap" : {
+      "de-de" : "Ellen",
+      "en-us" : "Ellen",
+      "es-es" : "Ellen",
+      "fr-fr" : "Ellen",
+      "id-id" : "Ellen",
+      "ja-jp" : "エレン",
+      "ko-kr" : "엘렌",
+      "pt-pt" : "Ellen",
+      "ru-ru" : "Эллен",
+      "th-th" : "Ellen",
+      "vi-vn" : "Ellen",
+      "zh-cn" : "艾莲",
+      "zh-tw" : "艾蓮"
+    },
+    "nameTextMapHash" : 1369939012938068405,
+    "rank" : 5
+  },
+  "1515" : {
+    "id" : 1515,
+    "l10nMap" : {
+      "de-de" : "Astra Yao",
+      "en-us" : "Astra Yao",
+      "es-es" : "Astra Yao",
+      "fr-fr" : "Astra Yao",
+      "id-id" : "Astra Yao",
+      "ja-jp" : "アストラ・ヤオ",
+      "ko-kr" : "아스트라 야오",
+      "pt-pt" : "Astra Yao",
+      "ru-ru" : "Астра Яо",
+      "th-th" : "Astra Yao",
+      "vi-vn" : "Astra Yao",
+      "zh-cn" : "耀嘉音",
+      "zh-tw" : "耀嘉音"
+    },
+    "nameTextMapHash" : 8613438468391436131,
+    "rank" : 5
+  },
   "20000" : {
     "id" : 20000,
     "l10nMap" : {
@@ -5077,6 +5117,46 @@
       "zh-tw" : "當第一聲「阿哈」響起"
     },
     "nameTextMapHash" : 13185461907927069549,
+    "rank" : 5
+  },
+  "23066" : {
+    "id" : 23066,
+    "l10nMap" : {
+      "de-de" : "Keine Schichten an Regentagen",
+      "en-us" : "No Shifts on Rainy Days",
+      "es-es" : "No trabajo en días de lluvia",
+      "fr-fr" : "Pas de service les jours de pluie",
+      "id-id" : "No Shifts on Rainy Days",
+      "ja-jp" : "雨の日はシフトに入れないで",
+      "ko-kr" : "비 오는 날엔 근무 배정 금지",
+      "pt-pt" : "Sem Escala em Dias de Chuva",
+      "ru-ru" : "Никаких смен в дождь",
+      "th-th" : "No Shifts on Rainy Days",
+      "vi-vn" : "Vui Lòng Không Xếp Lịch Vào Ngày Mưa",
+      "zh-cn" : "雨天请勿排班",
+      "zh-tw" : "雨天請勿排班"
+    },
+    "nameTextMapHash" : 10630967929994429419,
+    "rank" : 5
+  },
+  "23067" : {
+    "id" : 23067,
+    "l10nMap" : {
+      "de-de" : "Strahlend wie sie",
+      "en-us" : "Shine Bright Like Her",
+      "es-es" : "Como los haces de luz",
+      "fr-fr" : "D'une même lueur",
+      "id-id" : "Shine Bright Like Her",
+      "ja-jp" : "彼女のように耀いて",
+      "ko-kr" : "밝게 빛나는 그녀처럼",
+      "pt-pt" : "Brilhe Tão Intensamente Quanto Ela",
+      "ru-ru" : "Сияй как она",
+      "th-th" : "Shine Bright Like Her",
+      "vi-vn" : "Tỏa Sáng Như Cô Ấy",
+      "zh-cn" : "闪亮如她",
+      "zh-tw" : "閃亮如她"
+    },
+    "nameTextMapHash" : 13582258609589799684,
     "rank" : 5
   },
   "24000" : {
